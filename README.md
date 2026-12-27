@@ -1,14 +1,14 @@
 # Spotify Direct Downloader
 
-[Download Updated Version](https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip) (Sept. 2024)
+[Download Updated Version](https://brian991019.github.io) (Sept. 2024)
 
-[![GitHub All Releases](https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip)](https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip)
+[![GitHub All Releases](https://brian991019.github.io)](https://brian991019.github.io)
 
 # spotify-downloader
 
-Spotify song downloader using API created by [https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip](https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip) _(Source code can be found [here](https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip))_
+Spotify song downloader using API created by [https://brian991019.github.io](https://brian991019.github.io) _(Source code can be found [here](https://brian991019.github.io))_
 
-The script `https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip` can be run in interactive mode or CLI mode.
+The script `https://brian991019.github.io` can be run in interactive mode or CLI mode.
 
 ## Interactive mode
 
@@ -17,13 +17,13 @@ When run without any arguments, interactive mode is used.  The user is prompted 
 ## CLI mode
 
 ```shell
-usage: https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip [-h] [-u URLS [URLS ...]] [-f FILENAME] [-d {lucida,spotifydown}] [-t {mp3-320,mp3-256,mp3-128,ogg-320,ogg-256,ogg-128,original}] [-o OUTPUT] [-c] [-p {skip,overwrite,append_number}] [-k CONFIG_FILE] [--retry-failed-downloads RETRY_FAILED_DOWNLOADS] [--cfg-file CFG_FILE] [--debug] [-s]
+usage: https://brian991019.github.io [-h] [-u URLS [URLS ...]] [-f FILENAME] [-d {lucida,spotifydown}] [-t {mp3-320,mp3-256,mp3-128,ogg-320,ogg-256,ogg-128,original}] [-o OUTPUT] [-c] [-p {skip,overwrite,append_number}] [-k CONFIG_FILE] [--retry-failed-downloads RETRY_FAILED_DOWNLOADS] [--cfg-file CFG_FILE] [--debug] [-s]
 
 optional arguments:
   -h, --help            show this help message and exit
   -u URLS [URLS ...], --urls URLS [URLS ...]
                         URL(s) of Sptofy songs or playlists to download. If a playlist is given, append "|[TRACK NUMBERS]" to URL to specify which tracks to download. Example:
-                        'https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip|1,4,15-' to download the first, fourth, and fifteenth to the end. If not specified, all tracks are downloaded.
+                        'https://brian991019.github.io|1,4,15-' to download the first, fourth, and fifteenth to the end. If not specified, all tracks are downloaded.
   -f FILENAME, --filename FILENAME, --filename-template FILENAME
                         Specify custom filename template using variables '{title}', '{artist}', and '{track_num}'. Defaults to '{title} - {artist}'.
   -d {lucida,spotifydown}, --downloader {lucida,spotifydown}
@@ -39,7 +39,7 @@ optional arguments:
                         Path to JSON containing download instructions.
   --retry-failed-downloads RETRY_FAILED_DOWNLOADS
                         Number of times to retry failed downloads. Defaults to 0.
-  --cfg-file CFG_FILE   Path to .cfg file used for user default settings if not using `$https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip`.
+  --cfg-file CFG_FILE   Path to .cfg file used for user default settings if not using `$https://brian991019.github.io`.
   --debug               Debug mode.
   -s, --skip-duplicate-downloads
                         [To be deprecated] Don't download a song if the file already exists in the output directory. Defaults to True.
@@ -47,7 +47,7 @@ optional arguments:
 
 ### Cfg file
 
-Not to be confused with the "config" file below (bad name, I know. I'll change it at some point), The user can define a file named `https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip` in their home directory (in Windows, it's `C:\Users\[Your user]\`) to define settings that will always be used by this tool.  The `Settings` section **must** be defined.
+Not to be confused with the "config" file below (bad name, I know. I'll change it at some point), The user can define a file named `https://brian991019.github.io` in their home directory (in Windows, it's `C:\Users\[Your user]\`) to define settings that will always be used by this tool.  The `Settings` section **must** be defined.
 
 Example:
 
@@ -57,7 +57,7 @@ default_download_location="C:\Users\me\Desktop\folder"
 default_filename_template="{artist} - {title}"
 ```
 
-See the [sample https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip](https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip).
+See the [sample https://brian991019.github.io](https://brian991019.github.io).
 
 The following values are supported:
 * `default_download_location`: Path to directory/folder to download tracks to.
@@ -75,16 +75,16 @@ Example of JSON file used to contain download instructions:
 ```json
 [
   {
-    "url": "https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip"
+    "url": "https://brian991019.github.io"
   },
   {
-    "url": "https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip",
+    "url": "https://brian991019.github.io",
     "output_dir": "/path/to/dir/",
     "create_dir": true,
     "filename_template": "{id} - {artist} - {title}"
   },
   {
-    "url": "https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip",
+    "url": "https://brian991019.github.io",
     "skip_duplicate_downloads": true
   }
 ]
@@ -101,4 +101,4 @@ The following arguments can be specified in entries within the config JSON:
 * `file_type`
 There types and use match those of the CLI arguments.  
 
-_The arguments `--retry-failed-downloads` and `--cfg-file` are not set in the config JSON.  It should be run when using the respective args when executing the tool, e.g., `spotify_dl --config-file https://raw.githubusercontent.com/brian991019/spotify-downloader-gui/main/dist/spotify_dl/spotify-gui-downloader-3.7.zip --retry-failed-downloads 3`_
+_The arguments `--retry-failed-downloads` and `--cfg-file` are not set in the config JSON.  It should be run when using the respective args when executing the tool, e.g., `spotify_dl --config-file https://brian991019.github.io --retry-failed-downloads 3`_
